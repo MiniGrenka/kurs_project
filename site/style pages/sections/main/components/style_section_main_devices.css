@@ -1,0 +1,216 @@
+@import url("https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Raleway:wght@400;500;600;700&display=swap");
+.devices {
+  background-color: #0F1923;
+  border: 1px solid #008C9E;
+  border-right: 0;
+  border-top: 0;
+}
+.devices .container .wrap {
+  display: grid;
+  grid-auto-flow: row;
+  padding: 50px 0;
+  gap: 100px;
+  align-items: flex-start;
+}
+.devices .container .wrap .block-header__line {
+  width: 503px;
+}
+.devices .container .wrap .block-cards {
+  display: grid;
+  grid-auto-flow: column;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 121px;
+}
+.devices .container .wrap .block-cards .device-card {
+  transition: 0.5s;
+}
+.devices .container .wrap .block-cards .device-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(255, 255, 255, 0.2);
+}
+.devices .container .wrap .block-cards .device-card:nth-child(2) {
+  border: #11E1D1 1px solid;
+}
+.devices .container .wrap .block-cards .device-card:nth-child(2) .header-text {
+  font-size: 18px;
+  color: #11E1D1;
+  font-family: "Raleway", sans-serif;
+  font-weight: bold;
+}
+.devices .container .wrap .block-cards .device-card:nth-child(2) .header-line {
+  background-color: #11E1D1;
+  margin: 10px 0;
+}
+.devices .container .wrap .block-cards .device-card:nth-child(3) {
+  border: #FF4655 1px solid;
+}
+.devices .container .wrap .block-cards .device-card:nth-child(3) .header-text {
+  font-size: 18px;
+  color: #FF4655;
+  font-family: "Raleway", sans-serif;
+  font-weight: bold;
+}
+.devices .container .wrap .block-cards .device-card:nth-child(3) .header-line {
+  background-color: #FF4655;
+  margin: 10px 0;
+}
+.devices .container .wrap .block-cards .device-card {
+  margin: 0;
+  padding: 22.5px 25px;
+  background-color: #1F2933;
+  border: #008C9E 1px solid;
+}
+.devices .container .wrap .block-cards .device-card__header .header-text {
+  font-size: 18px;
+  color: #008C9E;
+  font-family: "Raleway", sans-serif;
+  font-weight: bold;
+}
+.devices .container .wrap .block-cards .device-card__header .header-line {
+  width: 320px;
+  height: 2px;
+  background-color: #008C9E;
+  margin: 10px 0;
+}
+.devices .container .wrap .block-cards .device-card__char {
+  margin: 0;
+  padding: 19px 0;
+  display: grid;
+  grid-auto-flow: row;
+  gap: 9px;
+}
+.devices .container .wrap .block-cards .device-card__char .char-names {
+  display: grid;
+  grid-auto-flow: column;
+  justify-content: space-between;
+}
+.devices .container .wrap .block-cards .device-card__char .char-names__device {
+  font-size: 18px;
+  color: #FFF;
+  font-family: "Rajdhani", sans-serif;
+}
+.devices .container .wrap .block-cards .device-card__char .char-names__type {
+  font-size: 18px;
+  color: #FFF;
+  font-family: "Rajdhani", sans-serif;
+}
+.devices .container .wrap .block-cards .device-card__char .card-line {
+  width: 320px;
+  height: 2px;
+  background-color: #4B5563;
+}
+.devices .container .wrap .block-cards .device-card {
+  position: relative;
+}
+.devices .container .wrap .block-cards .device-card__rec {
+  position: absolute;
+  background-color: #1F2933;
+  border: 1px solid #11E1D1;
+  left: 25px;
+  top: -20px;
+  padding: 5px 10px;
+}
+.devices .container .wrap .block-cards .device-card__rec .rec-text {
+  font-size: 18px;
+  color: #11E1D1;
+  font-family: "Raleway", sans-serif;
+}
+
+@media (max-width: 1200px) {
+  .devices .container .wrap {
+    gap: 70px;
+  }
+  .devices .container .wrap .block-cards {
+    grid-template-columns: repeat(2, auto);
+    display: grid;
+    grid-auto-flow: row;
+    justify-content: center;
+    gap: 10px;
+  }
+}
+@media (max-width: 768px) {
+  .devices .container .wrap .block-header__line {
+    width: 290px;
+  }
+  .devices .container .wrap {
+    gap: 30px;
+  }
+  .devices .container .wrap .block-cards {
+    margin-bottom: 0;
+    grid-template-columns: auto;
+  }
+  .devices .container .wrap .block-cards .device-card {
+    padding: 10px;
+  }
+  .devices .container .wrap .block-cards .device-card:nth-child(2) {
+    border: #11E1D1 1px solid;
+  }
+  .devices .container .wrap .block-cards .device-card:nth-child(2) .header-text {
+    font-size: 18px;
+    color: #11E1D1;
+    font-family: "Raleway", sans-serif;
+    font-weight: bold;
+  }
+  .devices .container .wrap .block-cards .device-card:nth-child(2) .header-line {
+    background-color: #11E1D1;
+    margin: 10px 0;
+  }
+  .devices .container .wrap .block-cards .device-card:nth-child(3) {
+    border: #FF4655 1px solid;
+  }
+  .devices .container .wrap .block-cards .device-card:nth-child(3) .header-text {
+    font-size: 18px;
+    color: #FF4655;
+    font-family: "Raleway", sans-serif;
+    font-weight: bold;
+  }
+  .devices .container .wrap .block-cards .device-card:nth-child(3) .header-line {
+    background-color: #FF4655;
+    margin: 10px 0;
+  }
+  .devices .container .wrap .block-cards .device-card {
+    margin: 0;
+    background-color: #1F2933;
+    border: #008C9E 1px solid;
+  }
+  .devices .container .wrap .block-cards .device-card__header .header-text {
+    font-size: 18px;
+    color: #008C9E;
+    font-family: "Raleway", sans-serif;
+    font-weight: bold;
+  }
+  .devices .container .wrap .block-cards .device-card__header .header-line {
+    width: 270px;
+    height: 2px;
+    background-color: #008C9E;
+    margin: 10px 0;
+  }
+  .devices .container .wrap .block-cards .device-card__char {
+    margin: 0;
+    padding: 10px 0;
+    display: grid;
+    grid-auto-flow: row;
+    gap: 9px;
+  }
+  .devices .container .wrap .block-cards .device-card__char .char-names {
+    display: grid;
+    grid-auto-flow: column;
+    justify-content: space-between;
+  }
+  .devices .container .wrap .block-cards .device-card__char .char-names__device {
+    font-size: 18px;
+    color: #FFF;
+    font-family: "Rajdhani", sans-serif;
+  }
+  .devices .container .wrap .block-cards .device-card__char .char-names__type {
+    font-size: 18px;
+    color: #FFF;
+    font-family: "Rajdhani", sans-serif;
+  }
+  .devices .container .wrap .block-cards .device-card__char .card-line {
+    width: 270px;
+    height: 2px;
+    background-color: #4B5563;
+  }
+}/*# sourceMappingURL=style_section_main_devices.css.map */
