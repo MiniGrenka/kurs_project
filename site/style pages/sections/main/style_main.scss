@@ -1,0 +1,33 @@
+//шрифт, миксины
+
+@import '../../mixins/fonts.scss';
+
+@import '../../mixins/mixins.scss';
+
+// общие компоненты
+
+@import '../../mixins/all_components.scss';
+
+//header
+
+@import '../../header&footer/header/header.scss';
+
+//main header
+
+@import '../../sections/main/components/style_section_main_header.scss';
+
+//main tariffs
+
+@import '../../sections/main/components/style_section_main_tariffs.scss';
+
+//main devices
+
+@import '../../sections/main/components/style_section_main_devices.scss';
+
+//main news
+
+@import '../../sections/main/components/style_section_main_news.scss';
+
+//footer
+
+@import '../../header&footer/footer/footer.scss';
