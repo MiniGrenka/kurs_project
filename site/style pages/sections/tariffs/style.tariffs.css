@@ -1,0 +1,897 @@
+@import url("https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Raleway:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Raleway:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Raleway:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Raleway:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Raleway:wght@400;500;600;700&display=swap");
+.wrap__design-panel .panel {
+  padding: 5px 10px;
+  background-color: #1F2933;
+  border: #11E1D1 1px solid;
+  display: grid;
+  width: -moz-max-content;
+  width: max-content;
+  align-items: center;
+  justify-content: center;
+}
+.wrap__design-panel .panel__text {
+  font-size: 14px;
+  color: #11E1D1;
+  font-family: "Rajdhani", sans-serif;
+  letter-spacing: 20%;
+  font-weight: bold;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 1170px;
+  margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+  .container {
+    max-width: 90vw;
+  }
+}
+.block-header--section-header {
+  display: grid;
+  grid-auto-flow: row;
+  gap: 15px;
+}
+.block-header--section-header .block-header__header {
+  margin: 0;
+  line-height: 100%;
+  font-size: 64px;
+  color: #FFF;
+  font-family: "Raleway", sans-serif;
+  font-weight: bolder;
+}
+.block-header--section-header .block-header__line {
+  background-color: #00F2FF;
+  height: 10px;
+}
+
+@media (max-width: 768px) {
+  .block-header--section-header .block-header__header {
+    font-size: 32px;
+    color: #FFF;
+    font-family: "Raleway", sans-serif;
+  }
+  .block-header--section-header .block-header__line {
+    height: 5px;
+  }
+}
+header {
+  background-color: #0F1923;
+}
+header .container .menu {
+  display: grid;
+  grid-auto-flow: column;
+  justify-content: space-between;
+  padding: 4px 0;
+}
+header .container .menu__left {
+  display: grid;
+  grid-auto-flow: column;
+  align-items: center;
+  gap: 30px;
+}
+header .container .menu__left .logo {
+  text-decoration: none;
+  display: grid;
+  justify-items: center;
+  align-items: center;
+  padding: 10px;
+  transition: 0.5s;
+}
+header .container .menu__left .logo:hover {
+  transform: scale(1.1);
+}
+header .container .menu__left .logo__text {
+  transition: 0.5s;
+}
+header .container .menu__left .logo__text:hover {
+  color: #11E1D1;
+}
+header .container .menu__left .logo__text:hover .V {
+  color: #FFF;
+}
+header .container .menu__left .logo__text {
+  font-size: 40px;
+  color: #FFF;
+  font-family: "Rajdhani", sans-serif;
+  font-weight: bold;
+}
+header .container .menu__left .logo__text .V {
+  transition: 0.5s;
+  color: #11E1D1;
+}
+header .container .menu__left .nav-list {
+  display: grid;
+  grid-auto-flow: column;
+  justify-items: flex-start;
+  padding: 0;
+  margin: 0;
+  gap: 30px;
+}
+header .container .menu__left .nav-list__item {
+  transition: 0.5s;
+}
+header .container .menu__left .nav-list__item:hover {
+  transform: scale(1.05);
+}
+header .container .menu__left .nav-list__item .item-link {
+  transition: 0.5s;
+}
+header .container .menu__left .nav-list__item .item-link:hover {
+  color: #11E1D1;
+}
+header .container .menu__left .nav-list__item .item-link {
+  font-size: 18px;
+  color: #FFF;
+  font-family: "Raleway", sans-serif;
+  text-decoration: none;
+}
+header .container .menu__right {
+  display: grid;
+  grid-auto-flow: column;
+  align-items: center;
+  padding: 0 5px;
+  gap: 15px;
+}
+header .container .menu__right .profile {
+  display: grid;
+  grid-auto-flow: column;
+  align-items: center;
+  gap: 10px;
+}
+header .container .menu__right .profile__photo {
+  width: 41px;
+  height: 41px;
+  border: 1px #11E1D1 solid;
+}
+header .container .menu__right .profile__name {
+  font-size: 18px;
+  color: #FFF;
+  font-family: "Rajdhani", sans-serif;
+}
+header .container .menu__right .FAQ-link {
+  text-decoration: none;
+}
+header .container .menu__right .FAQ-link .FAQ-button {
+  transition: 0.5s;
+}
+header .container .menu__right .FAQ-link .FAQ-button:hover {
+  color: #FFF;
+  border: #FFF solid 2px;
+  border-right: 0;
+}
+header .container .menu__right .FAQ-link .FAQ-button {
+  font-size: 24px;
+  color: #11E1D1;
+  font-family: "Rajdhani", sans-serif;
+  padding: 5px 30px;
+  border: 2px #11E1D1 solid;
+  border-right: 0;
+  background-color: transparent;
+  font-weight: bold;
+}
+header .container .menu__right .burger-menu {
+  display: none;
+}
+
+@media (max-width: 1024px) {
+  header .container .menu .menu__left .nav {
+    display: none;
+  }
+  header .container .menu .menu__right .burger-menu {
+    display: block;
+    display: grid;
+    align-items: center;
+  }
+  header .container .menu .menu__right .burger-menu img {
+    width: 48px;
+    height: 48px;
+  }
+}
+@media (max-width: 768px) {
+  header .container .menu .menu__left .nav {
+    display: none;
+  }
+  header .container .menu .menu__right .profile {
+    display: none;
+  }
+  header .container .menu .menu__right .FAQ-link {
+    display: none;
+  }
+}
+body.menu-open {
+  overflow: hidden;
+}
+
+.burger-menu {
+  display: none;
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+.burger-menu:hover {
+  transform: scale(1.08);
+}
+
+.mobile-backdrop {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(3px);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+  z-index: 90;
+}
+.mobile-backdrop.is-open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.mobile-menu {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: min(320px, 85vw);
+  height: 100dvh;
+  background-color: #0F1923;
+  border-left: 2px solid #11E1D1;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  transform: translateX(100%);
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+  z-index: 100;
+  box-sizing: border-box;
+}
+.mobile-menu.is-open {
+  transform: translateX(0);
+}
+.mobile-menu__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(17, 225, 209, 0.3);
+  padding-bottom: 12px;
+}
+.mobile-menu__status {
+  font-size: 14px;
+  color: #11E1D1;
+  font-family: "Rajdhani", sans-serif;
+}
+.mobile-menu__close {
+  background: transparent;
+  border: 1px solid #11E1D1;
+  color: #11E1D1;
+  width: 36px;
+  height: 36px;
+  font-size: 24px;
+  line-height: 1;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+.mobile-menu__close:hover {
+  background-color: #11E1D1;
+  color: #0F1923;
+}
+.mobile-menu__profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px;
+  background-color: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(17, 225, 209, 0.25);
+}
+.mobile-menu__profile .profile__photo {
+  width: 41px;
+  height: 41px;
+  border: 1px solid #11E1D1;
+}
+.mobile-menu__profile .profile__name {
+  font-size: 18px;
+  color: #FFF;
+  font-family: "Rajdhani", sans-serif;
+}
+
+.mobile-nav__list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 0;
+  margin: 0;
+}
+.mobile-nav__link {
+  font-size: 20px;
+  color: #FFF;
+  font-family: "Raleway", sans-serif;
+  text-decoration: none;
+  display: inline-block;
+  transition: color 0.25s ease, transform 0.25s ease;
+}
+.mobile-nav__link:hover {
+  color: #11E1D1;
+  transform: translateX(6px);
+}
+.mobile-nav__link--accent {
+  font-size: 20px;
+  color: #11E1D1;
+  font-family: "Rajdhani", sans-serif;
+  font-weight: bold;
+}
+
+.tariffs {
+  background-color: #0F1923;
+  border: 1px solid #008C9E;
+}
+.tariffs .container .wrap {
+  padding: 50px 0;
+  display: grid;
+  grid-auto-flow: row;
+  gap: 40px;
+}
+.tariffs .container .wrap .block-header__line {
+  width: 183px;
+}
+.tariffs .container .wrap .block-header--packets .block-header__line {
+  width: 150px;
+}
+.tariffs .container .wrap .tariffs-table {
+  display: grid;
+  grid-auto-flow: row;
+  gap: 14px;
+}
+.tariffs .container .wrap .tariffs-table .time-type-table {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 20px 30px;
+  padding: 0 20px;
+  align-items: stretch;
+}
+.tariffs .container .wrap .tariffs-table .time-type-table__card {
+  grid-column: span 2;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  background-color: #1F2933;
+  border: 1px solid #11E1D1;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+.tariffs .container .wrap .tariffs-table .time-type-table__card:first-child {
+  grid-column: 2/span 2;
+}
+.tariffs .container .wrap .tariffs-table .time-type-table__card .day,
+.tariffs .container .wrap .tariffs-table .time-type-table__card .night {
+  font-size: 18px;
+  color: #FFF;
+  font-family: "Raleway", sans-serif;
+  font-weight: bold;
+  line-height: 1.1;
+  white-space: nowrap;
+}
+.tariffs .container .wrap .tariffs-table .time-type-table__card .day {
+  text-align: left;
+}
+.tariffs .container .wrap .tariffs-table .time-type-table__card .night {
+  text-align: right;
+}
+.tariffs .container .wrap .tariffs-table .time-type-table__card .type-box {
+  padding: 6px 10px;
+  background-color: #FF4655;
+  white-space: nowrap;
+}
+.tariffs .container .wrap .tariffs-table .time-type-table__card .type-box__tariff {
+  font-size: 18px;
+  color: #FFF;
+  font-family: "Raleway", sans-serif;
+  font-weight: bold;
+  line-height: 1.1;
+}
+.tariffs .container .wrap .tariffs-table .price-table {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  padding: 16px 20px;
+  gap: 20px 30px;
+  background-color: #1F2933;
+  border: 1px solid #008C9E;
+  align-items: center;
+}
+.tariffs .container .wrap .tariffs-table .price-table__cell {
+  font-size: 40px;
+  color: #FFF;
+  font-family: "Rajdhani", sans-serif;
+  font-weight: bold;
+  text-align: center;
+  padding: 10px;
+}
+.tariffs .container .wrap .tariffs-table .price-table--time {
+  padding: 10px 0;
+  text-align: left;
+  white-space: nowrap;
+}
+.tariffs .container .wrap .button-box {
+  display: grid;
+  justify-content: center;
+}
+.tariffs .container .wrap .button-box .link-button {
+  text-decoration: none;
+}
+.tariffs .container .wrap .button-box .link-button .border-button {
+  transition: 0.5s;
+}
+.tariffs .container .wrap .button-box .link-button .border-button:hover {
+  transform: scale(1.1);
+}
+.tariffs .container .wrap .button-box .link-button .border-button {
+  border: 1px solid #FFF;
+  padding: 5px;
+}
+.tariffs .container .wrap .button-box .link-button .border-button .button {
+  transition: 0.5s;
+}
+.tariffs .container .wrap .button-box .link-button .border-button .button:hover {
+  background-color: #FFF;
+  color: #FF4655;
+}
+.tariffs .container .wrap .button-box .link-button .border-button .button {
+  padding: 20px 20px;
+  border: 0;
+  background-color: #FF4655;
+  font-size: 24px;
+  color: #FFF;
+  font-family: "Raleway", sans-serif;
+  font-weight: bold;
+}
+.tariffs .container .wrap .block-cards {
+  display: grid;
+  grid-auto-flow: column;
+  gap: 60px;
+  justify-content: center;
+}
+.tariffs .container .wrap .block-cards .tariff-card {
+  transition: 0.5s;
+}
+.tariffs .container .wrap .block-cards .tariff-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(255, 255, 255, 0.2);
+}
+.tariffs .container .wrap .block-cards .tariff-card {
+  display: grid;
+  grid-auto-flow: row;
+  position: relative;
+  gap: 8px;
+  background-color: #1F2933;
+  border: #11E1D1 1px solid;
+  margin: 10px;
+  padding: 15px;
+}
+.tariffs .container .wrap .block-cards .tariff-card__text {
+  display: grid;
+  grid-auto-flow: column;
+  justify-content: space-between;
+}
+.tariffs .container .wrap .block-cards .tariff-card__text .left-text {
+  display: grid;
+  grid-auto-flow: row;
+  gap: 5px;
+}
+.tariffs .container .wrap .block-cards .tariff-card__text .left-text__header {
+  font-size: 36px;
+  color: #FFF;
+  font-family: "Rajdhani", sans-serif;
+  font-weight: bold;
+}
+.tariffs .container .wrap .block-cards .tariff-card__text .left-text__price {
+  font-size: 36px;
+  color: #11E1D1;
+  font-family: "Rajdhani", sans-serif;
+  font-weight: bold;
+}
+.tariffs .container .wrap .block-cards .tariff-card__text .left-text__button {
+  text-decoration: none;
+}
+.tariffs .container .wrap .block-cards .tariff-card__text .left-text__button .button {
+  transition: 0.5s;
+}
+.tariffs .container .wrap .block-cards .tariff-card__text .left-text__button .button:hover {
+  background-color: #FFF;
+  color: #008C9E;
+}
+.tariffs .container .wrap .block-cards .tariff-card__text .left-text__button .button {
+  border: 0;
+  background-color: #008C9E;
+  padding: 15px;
+  font-size: 20px;
+  color: #FFF;
+  font-family: "Raleway", sans-serif;
+  font-weight: bold;
+}
+.tariffs .container .wrap .block-cards .tariff-card__text .right-text {
+  display: grid;
+  grid-auto-flow: row;
+  grid-template-rows: max-content max-content;
+  max-width: 195px;
+}
+.tariffs .container .wrap .block-cards .tariff-card__text .right-text__time {
+  font-size: 36px;
+  color: #FFF;
+  font-family: "Rajdhani", sans-serif;
+  font-weight: bold;
+  text-align: right;
+}
+.tariffs .container .wrap .block-cards .tariff-card__text .right-text__phrase {
+  font-size: 18px;
+  color: #FFF;
+  font-family: "Raleway", sans-serif;
+  text-align: right;
+}
+.tariffs .container .wrap .block-cards .tariff-card__icon {
+  background-color: #1F2933;
+  border: 1px solid #11E1D1;
+  padding: 13px;
+  position: absolute;
+  right: 7px;
+  top: 7px;
+  display: grid;
+  justify-content: center;
+  align-items: center;
+}
+.tariffs .container .wrap .main-tariff-phrase {
+  font-size: 64px;
+  color: #FFF;
+  font-family: "Raleway", sans-serif;
+  font-weight: bolder;
+  text-align: center;
+  margin: 0;
+}
+
+@media (max-width: 1200px) {
+  .tariffs .container .wrap .block-cards {
+    gap: 10px;
+    justify-content: center;
+  }
+  .tariffs .container .wrap .block-cards .tariff-card {
+    margin: 0;
+    padding: 10px;
+  }
+  .tariffs .container .wrap .main-tariff-phrase {
+    font-size: 32px;
+    color: #FFF;
+    font-family: "Raleway", sans-serif;
+  }
+}
+@media (max-width: 1024px) {
+  .tariffs .container .wrap .block-cards {
+    gap: 60px;
+    display: grid;
+    grid-auto-flow: row;
+  }
+  .tariffs .container .wrap .main-tariff-phrase {
+    font-size: 32px;
+    color: #FFF;
+    font-family: "Raleway", sans-serif;
+  }
+}
+@media (max-width: 768px) {
+  .tariffs .container .wrap .block-cards .tariff-card img {
+    width: 100%;
+  }
+  .tariffs .container .wrap .block-cards .tariff-card__text {
+    display: grid;
+    grid-auto-flow: column;
+    justify-content: space-between;
+  }
+  .tariffs .container .wrap .block-cards .tariff-card__text .left-text {
+    display: grid;
+    grid-auto-flow: row;
+    gap: 5px;
+  }
+  .tariffs .container .wrap .block-cards .tariff-card__text .left-text__header {
+    font-size: 20px;
+    color: #FFF;
+    font-family: "Rajdhani", sans-serif;
+    font-weight: bold;
+  }
+  .tariffs .container .wrap .block-cards .tariff-card__text .left-text__price {
+    font-size: 20px;
+    color: #11E1D1;
+    font-family: "Rajdhani", sans-serif;
+    font-weight: bold;
+  }
+  .tariffs .container .wrap .block-cards .tariff-card__text .left-text__button .button {
+    padding: 10px;
+    font-size: 12px;
+    color: #FFF;
+    font-family: "Raleway", sans-serif;
+  }
+  .tariffs .container .wrap .block-cards .tariff-card__text .right-text {
+    display: grid;
+    grid-auto-flow: row;
+    grid-template-rows: max-content max-content;
+    max-width: 150px;
+  }
+  .tariffs .container .wrap .block-cards .tariff-card__text .right-text__time {
+    font-size: 20px;
+    color: #FFF;
+    font-family: "Rajdhani", sans-serif;
+    font-weight: bold;
+    text-align: right;
+  }
+  .tariffs .container .wrap .block-cards .tariff-card__text .right-text__phrase {
+    font-size: 10px;
+    color: #FFF;
+    font-family: "Raleway", sans-serif;
+    text-align: right;
+  }
+}
+.tariffs-scroll {
+  width: 100%;
+  overflow-x: auto;
+  padding-bottom: 6px;
+  scrollbar-width: none;
+}
+.tariffs-scroll::-webkit-scrollbar {
+  display: none;
+}
+.tariffs-scroll .tariffs-table {
+  min-width: 1060px;
+}
+
+.tariffs-slider {
+  display: none;
+  align-items: center;
+  gap: 16px;
+  padding: 10px 14px;
+  background-color: #1F2933;
+  border: 1px solid #008C9E;
+}
+.tariffs-slider.is-visible {
+  display: flex;
+}
+.tariffs-slider__range {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+       appearance: none;
+  width: 100%;
+  height: 6px;
+  background: #0F1923;
+  border: 1px solid #008C9E;
+  outline: none;
+  cursor: pointer;
+}
+.tariffs-slider__range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 48px;
+  height: 16px;
+  background: #11E1D1;
+  cursor: grab;
+  -webkit-transition: background-color 0.2s ease, transform 0.2s ease;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+.tariffs-slider__range::-webkit-slider-thumb:hover {
+  background: #FF4655;
+}
+.tariffs-slider__range::-webkit-slider-thumb:active {
+  cursor: grabbing;
+  transform: scaleY(1.15);
+}
+.tariffs-slider__range::-moz-range-thumb {
+  width: 48px;
+  height: 16px;
+  background: #11E1D1;
+  border: 1px solid #FFF;
+  border-radius: 0;
+  cursor: grab;
+  -moz-transition: background-color 0.2s ease, transform 0.2s ease;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+.tariffs-slider__range::-moz-range-thumb:hover {
+  background: #FF4655;
+}
+.tariffs-slider__range::-moz-range-thumb:active {
+  cursor: grabbing;
+  transform: scaleY(1.15);
+}
+
+footer {
+  background-color: #1F2933;
+}
+footer .container .wrap {
+  padding: 56px 0;
+  display: grid;
+  grid-auto-flow: row;
+  align-items: center;
+  gap: 30px;
+}
+footer .container .wrap .support {
+  display: grid;
+  grid-auto-flow: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  border-bottom: 1px solid #4B5563;
+}
+footer .container .wrap .support__social-network {
+  margin: 0;
+  display: grid;
+  grid-auto-flow: row;
+  padding: 10px;
+  gap: 10px;
+}
+footer .container .wrap .support__social-network .sn-item--logo {
+  transition: 0.5s;
+}
+footer .container .wrap .support__social-network .sn-item--logo:hover {
+  transform: scale(1.1);
+}
+footer .container .wrap .support__social-network .sn-item .logo {
+  text-decoration: none;
+  padding: 0;
+}
+footer .container .wrap .support__social-network .sn-item .logo__text {
+  transition: 0.5s;
+}
+footer .container .wrap .support__social-network .sn-item .logo__text:hover {
+  color: #11E1D1;
+}
+footer .container .wrap .support__social-network .sn-item .logo__text:hover .V {
+  color: #FFF;
+}
+footer .container .wrap .support__social-network .sn-item .logo__text {
+  font-size: 40px;
+  color: #FFF;
+  font-family: "Rajdhani", sans-serif;
+  font-weight: bold;
+}
+footer .container .wrap .support__social-network .sn-item .logo__text .V {
+  color: #11E1D1;
+}
+footer .container .wrap .support__social-network .sn-item__text {
+  display: grid;
+  grid-auto-flow: row;
+  justify-content: flex-start;
+}
+footer .container .wrap .support__social-network .sn-item__text .text-block {
+  font-size: 18px;
+  color: #FFF;
+  font-family: "Rajdhani", sans-serif;
+}
+footer .container .wrap .support__social-network .sn-item .sn-icons {
+  display: grid;
+  grid-auto-flow: column;
+  justify-content: flex-start;
+  gap: 22px;
+}
+footer .container .wrap .support__social-network .sn-item .sn-icons__link {
+  text-decoration: none;
+}
+footer .container .wrap .support__social-network .sn-item .sn-icons__link .link-icon {
+  transition: 0.5s;
+}
+footer .container .wrap .support__social-network .sn-item .sn-icons__link .link-icon:hover {
+  transform: scale(1.05);
+}
+footer .container .wrap .support__social-network .sn-item .sn-icons__link .link-icon {
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  height: 70px;
+  width: 70px;
+  border: solid 1px #4B5563;
+}
+footer .container .wrap .support__contacts {
+  padding: 10px;
+  margin: 0;
+  display: grid;
+  grid-auto-flow: row;
+  gap: 15px;
+}
+footer .container .wrap .support__contacts .contacts-item {
+  display: grid;
+  grid-auto-flow: column;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 15px;
+}
+footer .container .wrap .support__contacts .contacts-item__head {
+  font-size: 26px;
+  color: #FFF;
+  font-family: "Raleway", sans-serif;
+  font-weight: bold;
+}
+footer .container .wrap .support__contacts .contacts-item__line {
+  height: 3px;
+  width: 300px;
+  background-color: #11E1D1;
+}
+footer .container .wrap .support__contacts .contacts-item__block {
+  width: 30px;
+  height: 30px;
+  display: grid;
+  align-items: center;
+  justify-content: center;
+}
+footer .container .wrap .support__contacts .contacts-item__link {
+  transition: 0.5s;
+}
+footer .container .wrap .support__contacts .contacts-item__link:hover {
+  transform: scale(1.05);
+  color: #11E1D1;
+}
+footer .container .wrap .support__contacts .contacts-item__link {
+  text-decoration: none;
+  font-size: 18px;
+  color: #FFF;
+  font-family: "Rajdhani", sans-serif;
+}
+footer .container .wrap .support__links {
+  padding: 10px;
+  margin: 0;
+  display: grid;
+  grid-auto-flow: row;
+  gap: 15px;
+}
+footer .container .wrap .support__links .links-item {
+  display: grid;
+  grid-auto-flow: column;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 15px;
+}
+footer .container .wrap .support__links .links-item__head {
+  font-size: 26px;
+  color: #FFF;
+  font-family: "Raleway", sans-serif;
+  font-weight: bold;
+}
+footer .container .wrap .support__links .links-item__line {
+  height: 3px;
+  width: 300px;
+  background-color: #11E1D1;
+}
+footer .container .wrap .support__links .links-item__text {
+  transition: 0.5s;
+}
+footer .container .wrap .support__links .links-item__text:hover {
+  transform: scale(1.05);
+  color: #11E1D1;
+}
+footer .container .wrap .support__links .links-item__text {
+  text-decoration: none;
+  font-size: 18px;
+  color: #FFF;
+  font-family: "Rajdhani", sans-serif;
+}
+
+@media (max-width: 1024px) {
+  footer .container .wrap {
+    justify-content: center;
+  }
+  footer .container .wrap .support {
+    display: grid;
+    grid-auto-flow: row;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    grid-template-columns: repeat(2, auto);
+  }
+}
+@media (max-width: 768px) {
+  footer .container .wrap .support {
+    grid-template-columns: auto;
+  }
+}/*# sourceMappingURL=style.tariffs.css.map */
