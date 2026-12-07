@@ -1,0 +1,211 @@
+@import url("https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Raleway:wght@400;500;600;700&display=swap");
+.tariff-cards {
+  background-color: #0F1923;
+  border-right: #008C9E 1px solid;
+  border-bottom: #008C9E 1px solid;
+}
+.tariff-cards .container .wrap {
+  padding: 50px 0;
+  display: grid;
+  grid-auto-flow: row;
+  gap: 33px;
+}
+.tariff-cards .container .wrap .block-header__line {
+  width: 368px;
+}
+.tariff-cards .container .wrap .block-cards {
+  display: grid;
+  grid-auto-flow: column;
+  gap: 60px;
+  justify-content: center;
+}
+.tariff-cards .container .wrap .block-cards .tariff-card {
+  transition: 0.5s;
+}
+.tariff-cards .container .wrap .block-cards .tariff-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(255, 255, 255, 0.2);
+}
+.tariff-cards .container .wrap .block-cards .tariff-card {
+  display: grid;
+  grid-auto-flow: row;
+  position: relative;
+  gap: 8px;
+  background-color: #1F2933;
+  border: #11E1D1 1px solid;
+  margin: 10px;
+  padding: 15px;
+}
+.tariff-cards .container .wrap .block-cards .tariff-card__text {
+  display: grid;
+  grid-auto-flow: column;
+  justify-content: space-between;
+}
+.tariff-cards .container .wrap .block-cards .tariff-card__text .left-text {
+  display: grid;
+  grid-auto-flow: row;
+  gap: 5px;
+}
+.tariff-cards .container .wrap .block-cards .tariff-card__text .left-text__header {
+  font-size: 36px;
+  color: #FFF;
+  font-family: "Rajdhani", sans-serif;
+  font-weight: bold;
+}
+.tariff-cards .container .wrap .block-cards .tariff-card__text .left-text__price {
+  font-size: 36px;
+  color: #11E1D1;
+  font-family: "Rajdhani", sans-serif;
+  font-weight: bold;
+}
+.tariff-cards .container .wrap .block-cards .tariff-card__text .left-text__button {
+  text-decoration: none;
+}
+.tariff-cards .container .wrap .block-cards .tariff-card__text .left-text__button .button {
+  transition: 0.5s;
+}
+.tariff-cards .container .wrap .block-cards .tariff-card__text .left-text__button .button:hover {
+  background-color: #FFF;
+  color: #008C9E;
+}
+.tariff-cards .container .wrap .block-cards .tariff-card__text .left-text__button .button {
+  border: 0;
+  background-color: #008C9E;
+  padding: 15px;
+  font-size: 20px;
+  color: #FFF;
+  font-family: "Raleway", sans-serif;
+  font-weight: bold;
+}
+.tariff-cards .container .wrap .block-cards .tariff-card__text .right-text {
+  display: grid;
+  grid-auto-flow: row;
+  grid-template-rows: max-content max-content;
+  max-width: 195px;
+}
+.tariff-cards .container .wrap .block-cards .tariff-card__text .right-text__time {
+  font-size: 36px;
+  color: #FFF;
+  font-family: "Rajdhani", sans-serif;
+  font-weight: bold;
+  text-align: right;
+}
+.tariff-cards .container .wrap .block-cards .tariff-card__text .right-text__phrase {
+  font-size: 18px;
+  color: #FFF;
+  font-family: "Raleway", sans-serif;
+  text-align: right;
+}
+.tariff-cards .container .wrap .block-cards .tariff-card__icon {
+  background-color: #1F2933;
+  border: 1px solid #11E1D1;
+  padding: 13px;
+  position: absolute;
+  right: 7px;
+  top: 7px;
+  display: grid;
+  justify-content: center;
+  align-items: center;
+}
+.tariff-cards .container .wrap .block-link {
+  display: grid;
+  justify-content: center;
+}
+.tariff-cards .container .wrap .block-link__link {
+  transition: 0.5s;
+}
+.tariff-cards .container .wrap .block-link__link:hover {
+  transform: scale(1.05);
+}
+.tariff-cards .container .wrap .block-link__link {
+  text-decoration: none;
+  display: grid;
+  grid-auto-flow: column;
+  align-items: center;
+  gap: 8px;
+}
+.tariff-cards .container .wrap .block-link__link .other-tariffs {
+  font-size: 24px;
+  color: #11E1D1;
+  font-family: "Raleway", sans-serif;
+}
+
+@media (max-width: 1200px) {
+  .tariff-cards .container .wrap .block-cards {
+    gap: 10px;
+  }
+  .tariff-cards .container .wrap .block-cards .tariff-card {
+    margin: 0;
+    padding: 10px;
+  }
+}
+@media (max-width: 1024px) {
+  .tariff-cards .container .wrap .block-cards {
+    display: grid;
+    grid-auto-flow: row;
+    justify-content: center;
+  }
+}
+@media (max-width: 768px) {
+  .tariff-cards .container .wrap .block-header__line {
+    width: 270px;
+  }
+  .tariff-cards .container .wrap .block-cards .tariff-card img {
+    width: 100%;
+  }
+  .tariff-cards .container .wrap .block-cards .tariff-card__text {
+    display: grid;
+    grid-auto-flow: column;
+    justify-content: space-between;
+  }
+  .tariff-cards .container .wrap .block-cards .tariff-card__text .left-text {
+    display: grid;
+    grid-auto-flow: row;
+    gap: 5px;
+  }
+  .tariff-cards .container .wrap .block-cards .tariff-card__text .left-text__header {
+    font-size: 20px;
+    color: #FFF;
+    font-family: "Rajdhani", sans-serif;
+    font-weight: bold;
+  }
+  .tariff-cards .container .wrap .block-cards .tariff-card__text .left-text__price {
+    font-size: 20px;
+    color: #11E1D1;
+    font-family: "Rajdhani", sans-serif;
+    font-weight: bold;
+  }
+  .tariff-cards .container .wrap .block-cards .tariff-card__text .left-text__button .button {
+    padding: 10px;
+    font-size: 12px;
+    color: #FFF;
+    font-family: "Raleway", sans-serif;
+  }
+  .tariff-cards .container .wrap .block-cards .tariff-card__text .right-text {
+    display: grid;
+    grid-auto-flow: row;
+    grid-template-rows: max-content max-content;
+    max-width: 150px;
+  }
+  .tariff-cards .container .wrap .block-cards .tariff-card__text .right-text__time {
+    font-size: 20px;
+    color: #FFF;
+    font-family: "Rajdhani", sans-serif;
+    font-weight: bold;
+    text-align: right;
+  }
+  .tariff-cards .container .wrap .block-cards .tariff-card__text .right-text__phrase {
+    font-size: 10px;
+    color: #FFF;
+    font-family: "Raleway", sans-serif;
+    text-align: right;
+  }
+  .tariff-cards .container .wrap .block-link__link .other-tariffs {
+    font-size: 16px;
+    color: #11E1D1;
+    font-family: "Raleway", sans-serif;
+  }
+  .tariff-cards .container .wrap .block-link__link img {
+    width: 70%;
+  }
+}/*# sourceMappingURL=style_section_main_tariffs.css.map */
