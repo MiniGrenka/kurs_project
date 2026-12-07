@@ -1,0 +1,286 @@
+@import '../../mixins/fonts.scss';
+
+@import '../../mixins/mixins.scss';
+
+header {
+    background-color: #0F1923;
+    .container {
+        .menu {
+            @include grid(column);
+            justify-content: space-between;
+            padding: 4px 0;
+            &__left {
+                @include grid(column);
+                align-items: center;
+                gap: 30px;
+                .logo {
+                    text-decoration: none;
+                    display: grid;
+                    justify-items: center;
+                    align-items: center;
+                    padding: 10px;
+                    transition: 0.5s;
+                    &:hover {
+                        transform: scale(1.1);
+                    }
+                    &__text {
+                        transition: 0.5s;
+                        &:hover {
+                            color: #11E1D1;
+                            .V {
+                                color: #FFF;
+                            }
+                        }
+                        @include font(eng, 40px, #FFF);
+                        font-weight: bold;
+                        .V {
+                            transition: 0.5s;
+                            color: #11E1D1;
+                        }
+                    }
+                }
+                .nav {
+                    &-list {
+                        @include grid(column);
+                        justify-items: flex-start;
+                        padding: 0;
+                        margin: 0;
+                        gap: 30px;
+                        &__item {
+                            transition: 0.5s;
+                            &:hover {
+                                transform: scale(1.05);
+                            }
+                            .item-link {
+                                transition: 0.5s;
+                                &:hover {
+                                    color: #11E1D1;
+                                }
+                                @include font(rus, 18px, #FFF);
+                                text-decoration: none;
+                            }
+                        }
+                    }
+                }
+            }
+            &__right {
+                @include grid(column);
+                align-items: center;
+                padding: 0 5px;
+                gap: 15px;
+                .profile {
+                    @include grid(column);
+                    align-items: center;
+                    gap: 10px;
+                    &__photo {
+                        width: 41px;
+                        height: 41px;
+                        border: 1px #11E1D1 solid;
+                    }
+                    &__name {
+                        @include font(eng, 18px, #FFF)
+                    }
+                }
+                .FAQ-link {
+                    text-decoration: none;
+                    .FAQ-button {
+                        transition: 0.5s;
+                        &:hover {
+                            color: #FFF;
+                            border: #FFF solid 2px;
+                            border-right: 0;
+                        }
+                        @include font(eng, 24px, #11E1D1);
+                        padding: 5px 30px;
+                        border: 2px #11E1D1 solid;
+                        border-right: 0;
+                        background-color: transparent;
+                        font-weight: bold;
+                    }
+                }
+                .burger-menu {
+                    display: none;
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 1024px) {
+    header {
+        .container {
+            .menu {
+                .menu__left {
+                    .nav {
+                        display: none;
+                    }
+                }
+                .menu__right {
+                    .burger-menu {
+                        display: block;
+                        display: grid;
+                        align-items: center;
+                        img {
+                            width: 48px;
+                            height: 48px;
+                        }
+                    }
+                }
+            }
+        }
+    } 
+}
+
+@media (max-width: 768px) {
+    header {
+        .container {
+            .menu {
+                .menu__left {
+                    .nav {
+                        display: none;
+                    }
+                }
+                .menu__right {
+                    .profile {
+                        display: none;
+                    }
+                    .FAQ-link {
+                        display: none;
+                    }
+                }
+            }
+        }
+    } 
+}
+
+
+// burger-menu
+body.menu-open {
+    overflow: hidden;
+}
+
+.burger-menu {
+    display: none;
+    background: transparent;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+
+    &:hover {
+        transform: scale(1.08);
+    }
+}
+
+.mobile-backdrop {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(3px);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+    z-index: 90;
+
+    &.is-open {
+        opacity: 1;
+        visibility: visible;
+    }
+}
+
+.mobile-menu {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: min(320px, 85vw);
+    height: 100dvh;
+    background-color: #0F1923;
+    border-left: 2px solid #11E1D1;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    transform: translateX(100%);
+    transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    z-index: 100;
+    box-sizing: border-box;
+
+    &.is-open {
+        transform: translateX(0);
+    }
+
+    &__top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        border-bottom: 1px solid rgba(17, 225, 209, 0.3);
+        padding-bottom: 12px;
+    }
+
+    &__status {
+        @include font(eng, 14px, #11E1D1);
+    }
+
+    &__close {
+        background: transparent;
+        border: 1px solid #11E1D1;
+        color: #11E1D1;
+        width: 36px;
+        height: 36px;
+        font-size: 24px;
+        line-height: 1;
+        cursor: pointer;
+        transition: 0.25s ease;
+
+        &:hover {
+            background-color: #11E1D1;
+            color: #0F1923;
+        }
+    }
+
+    &__profile {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 10px;
+        background-color: rgba(255, 255, 255, 0.03);
+        border: 1px solid rgba(17, 225, 209, 0.25);
+
+        .profile__photo {
+            width: 41px;
+            height: 41px;
+            border: 1px solid #11E1D1;
+        }
+
+        .profile__name {
+            @include font(eng, 18px, #FFF);
+        }
+    }
+}
+
+.mobile-nav {
+    &__list {
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+        padding: 0;
+        margin: 0;
+    }
+
+    &__link {
+        @include font(rus, 20px, #FFF);
+        text-decoration: none;
+        display: inline-block;
+        transition: color 0.25s ease, transform 0.25s ease;
+
+        &:hover {
+            color: #11E1D1;
+            transform: translateX(6px);
+        }
+
+        &--accent {
+            @include font(eng, 20px, #11E1D1);
+            font-weight: bold;
+        }
+    }
+}
