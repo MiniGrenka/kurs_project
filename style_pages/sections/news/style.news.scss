@@ -1,0 +1,21 @@
+//шрифт, миксины
+
+@import '../../mixins/fonts.scss';
+
+@import '../../mixins/mixins.scss';
+
+// общие компоненты
+
+@import '../../mixins/all_components.scss';
+
+// header
+
+@import '../../header&footer/header/header.scss';
+
+// news
+
+@import '../news/components/style_news_news.scss';
+
+// footer
+
+@import '../../header&footer/footer/footer.scss';

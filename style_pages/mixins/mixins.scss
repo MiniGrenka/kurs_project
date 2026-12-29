@@ -1,0 +1,20 @@
+
+// настройка шрифтов
+
+@mixin font($lang, $size, $color) {
+  font-size: $size;
+  color: $color;
+  
+  @if $lang == eng {
+    font-family: 'Rajdhani', sans-serif;
+  } @else if $lang == rus {
+    font-family: 'Raleway', sans-serif;
+  }
+}
+
+// grid
+
+@mixin grid($type) {
+  display: grid;
+  grid-auto-flow: $type;
+}

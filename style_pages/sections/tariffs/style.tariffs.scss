@@ -1,0 +1,21 @@
+// шрифты, миксины
+
+@import '../../mixins/fonts.scss';
+
+@import '../../mixins/mixins.scss';
+
+// общие компоненты
+
+@import '../../mixins/all_components.scss';
+
+// haeder
+
+@import '../../header&footer/header/header.scss';
+
+// tariffs
+
+@import '../tariffs/components/style_tariffs_tariffs.scss';
+
+// footer
+
+@import '../../header&footer/footer/footer.scss';
