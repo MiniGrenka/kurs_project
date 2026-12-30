@@ -4,7 +4,7 @@ const mobileMenu = document.querySelector('.mobile-menu');
 const backdrop = document.querySelector('[data-menu-backdrop]');
 const menuLinks = document.querySelectorAll('.mobile-nav__link');
 
-const DESKTOP_BREAKPOINT = 900;
+const DESKTOP_BREAKPOINT = 1024;
 
 function openMenu() {
     if (!mobileMenu || !burgerBtn) return;
